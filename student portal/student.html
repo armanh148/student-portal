@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TMS Portal - Dashboard</title>
+
+  <!-- TAILWIND CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- CUSTOM COLORS -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#FFA500",
+            blackbg: "#000000",
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="bg-blackbg text-white min-h-screen">
+
+  <!-- HEADER -->
+  <header class="w-full bg-orange-400 text-black px-6 py-4 flex justify-between items-center shadow-lg">
+        <div class="flex items-center">
+            <img src="logo.png" alt="Logo" class="w-12 border-2 border-white rounded-full shadow-black">
+            <h1 class="font-bold text-2xl ml-2">TMS Portal</h1>
+        </div>
+        <div class="options">
+             <a href="#" class="bg-orange-500 text-black font-semibold px-6 py-2 rounded-lg hover:bg-orange-700 text-white">Change Password</a>
+            <a href="#" id="logout-link" class="bg-orange-500 text-black font-semibold px-6 py-2 rounded-lg hover:bg-orange-700 text-white">Log Out</a>
+        </div>
+    </header>
+
+  <div class="w-11/12 mx-auto mt-10">
+
+    <div>
+      <h1 class="font-bold text-4xl ml-2">MY PROGRESS</h1>
+    </div>
+    <!-- PROFILE CARD -->
+    <div class="flex items-center gap-6 bg-white/5 border border-primary rounded-xl p-6 mb-10">
+      <img src="https://i.postimg.cc/XJ8K3vZ7/user.png" class="w-20 h-20 rounded-full border-4 border-primary" />
+      <div>
+        <h3 class="text-xl font-semibold">Welcome, S.M. Arman Haider Naqvi!</h3>
+        <p class="text-gray-300">Your Moodle ID: <span class="font-bold">34104-5620815-1</span></p>
+      </div>
+    </div>
+
+    <!-- STATS -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+      <div class="bg-white/5 border border-primary rounded-xl p-8 text-center">
+        <h1 class="text-4xl font-bold">0</h1>
+        <p class="text-gray-300 mt-2">My Courses</p>
+      </div>
+
+      <div class="bg-white/5 border border-primary rounded-xl p-8 text-center">
+        <h1 class="text-4xl font-bold">0</h1>
+        <p class="text-gray-300 mt-2">Completed Exams</p>
+      </div>
+
+      <div class="bg-white/5 border border-primary rounded-xl p-8 text-center">
+        <h1 class="text-4xl font-bold">0%</h1>
+        <p class="text-gray-300 mt-2">Progress</p>
+      </div>
+    </div>
+
+    <!-- MY COURSES -->
+    <div class="bg-white/5 border border-primary rounded-xl p-6 mb-10">
+      <h2 class="text-2xl font-semibold mb-4">My Courses</h2>
+      <div class="overflow-x-auto">
+        <table class="w-full">
+          <thead>
+            <tr class="bg-white/10 text-left text-gray-300">
+              <th class="p-3">Course</th>
+              <th class="p-3">Enrollment Date</th>
+              <th class="p-3">Deadline</th>
+              <th class="p-3">Status</th>
+              <th class="p-3">Designation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="p-4 text-center text-gray-400" colspan="5">No Results Found</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- EXAM RESULTS -->
+    <div class="bg-white/5 border border-primary rounded-xl p-6 mb-10">
+      <h2 class="text-2xl font-semibold mb-4">My Exam Results</h2>
+      <div class="overflow-x-auto">
+        <table class="w-full">
+          <thead>
+            <tr class="bg-white/10 text-left text-gray-300">
+              <th class="p-3">Course</th>
+              <th class="p-3">Exam Type</th>
+              <th class="p-3">Exam Date</th>
+              <th class="p-3">Total Marks</th>
+              <th class="p-3">Obtained Marks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="p-4 text-center text-gray-400" colspan="5">No Results Found</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

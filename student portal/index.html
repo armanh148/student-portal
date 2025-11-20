@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <script src="https://kit.fontawesome.com/your-kit.js" crossorigin="anonymous"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #FFFFFF;
+            background-color: #000000;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            height: 100vh;
+            padding-left: 15%;
+        }
+
+        .login-card {
+            background: #FFFFFF;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            width: 350px;
+            text-align: center;
+            position: relative;
+            border: 1px solid #FFA500;
+            box-shadow: 0 0 20px rgba(255, 165, 0, 0.2);
+        }
+
+        .login-card::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, rgba(255, 165, 0, 0.5), rgba(255, 140, 0, 0.5));
+            border-radius: 22px;
+            z-index: -1;
+            opacity: 0.7;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        .logo {
+            width: 40px;
+            height: 40px;
+            margin-right: 10px;
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(255, 165, 0, 0.5);
+        }
+
+        h1 {
+            font-size: 28px;
+            color: #FFA500;
+            text-shadow: 0 0 10px rgba(255, 165, 0, 0.5);
+            font-weight: 300;
+            margin: 0;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #FFA500;
+            font-size: 14px;
+            font-weight: 500;
+            text-align: left;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #FFA500;
+            border-radius: 10px;
+            background: #FFFFFF;
+            color: #000000;
+            font-size: 16px;
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1), 0 0 10px rgba(255, 165, 0, 0.2);
+            outline: none;
+            transition: all 0.3s ease;
+        }
+
+        input:focus {
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1), 0 0 20px rgba(255, 165, 0, 0.5);
+            background: #FFFFFF;
+        }
+
+        input::placeholder {
+            color: #666666;
+        }
+
+        button {
+            width: 70%;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(145deg, #EF6524 0%, #ffa500 100%);
+            color: #000000;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(239, 101, 36, 0.3), 0 0 20px rgba(239, 101, 36, 0.5);
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            box-shadow: 0 6px 12px rgba(255, 165, 0, 0.4), 0 0 30px rgba(255, 165, 0, 0.7);
+            transform: translateY(-2px);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body id="animationDiv">
+    <div class="login-card">
+        <div class="header">
+            <img src="logo.png" alt="Logo" class="logo">
+            <h1>TMS Portal</h1>
+        </div>
+        <div class="input-group">
+            <label for="username">Username:</label>
+            <input type="text" id="username" placeholder="Enter your username">
+        </div>
+        <div class="input-group">
+            <label for="password">Password:</label>
+            <input type="password" id="password" placeholder="Enter your password">
+        </div>
+        <button onclick="window.location.href='admin-dashboard.html'">Login</button>
+    </div>
+    
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js
+"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js
+"></script>
+<script>
+VANTA.GLOBE({
+  el: "#animationDiv",
+  mouseControls: true,
+  touchControls: true,
+  gyroControls: false,
+  minHeight: 200.00,
+  minWidth: 200.00,
+  scale: 1.00,
+  scaleMobile: 1.00,
+  color: 0xf96100,
+  backgroundColor: 0x000000
+})
+</script>
+</html>
